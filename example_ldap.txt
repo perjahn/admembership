@@ -1,0 +1,33 @@
+dn: CN=John Doe,OU=Users,DC=example,DC=com
+cn: John Doe
+samaccountname: john.doe
+displayname: John Doe
+objectclass: user
+objectclass: person
+objectclass: organizationalPerson
+memberof: CN=Engineering,OU=Groups,DC=example,DC=com
+memberof: CN=Development Team,OU=Groups,DC=example,DC=com
+
+dn: CN=Engineering,OU=Groups,DC=example,DC=com
+cn: Engineering
+samaccountname: engineering
+objectclass: group
+memberof: CN=All Staff,OU=Groups,DC=example,DC=com
+
+dn: CN=Development Team,OU=Groups,DC=example,DC=com
+cn: Development Team
+samaccountname: dev-team
+objectclass: group
+memberof: CN=All Staff,OU=Groups,DC=example,DC=com
+memberof: CN=Technical,OU=Groups,DC=example,DC=com
+
+dn: CN=All Staff,OU=Groups,DC=example,DC=com
+cn: All Staff
+samaccountname: all-staff
+objectclass: group
+
+dn: CN=Technical,OU=Groups,DC=example,DC=com
+cn: Technical
+samaccountname: technical
+objectclass: group
+memberof: CN=All Staff,OU=Groups,DC=example,DC=com
